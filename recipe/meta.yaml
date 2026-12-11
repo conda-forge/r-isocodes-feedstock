@@ -3,7 +3,7 @@
 
 package:
   name: r-isocodes
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8fb911944e416f8ddb7defcf5f18b8652473eb96b40b8f131eda59e5d4ce8606
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
